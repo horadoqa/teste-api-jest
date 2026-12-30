@@ -1,10 +1,24 @@
-## Automação de Testes de API com Jest e JavaScript
+## Automação de Testes de API com JEST (JavaScript Testing)
 
-![API Tests](https://github.com/horadoqa/jest/actions/workflows/api-tests.yml/badge.svg)
+![API Tests](https://github.com/horadoqa/teste-api-jest/actions/workflows/api-tests.yml/badge.svg)
 
-Projeto de automação de testes de API REST desenvolvido com JavaScript, Node.js, Jest e Fetch API, utilizando a plataforma ServeRest (https://serverest.dev/) como ambiente de testes.
+Projeto de automação de testes de API REST desenvolvido com JavaScript, Node.js, Jest e Fetch API, utilizando a plataforma [ServeRest.dev](https://serverest.dev/) como ambiente de testes.
 
 O objetivo é validar os principais comportamentos de uma API por meio de testes automatizados, garantindo a integridade das operações HTTP, os códigos de resposta e os dados retornados pelos endpoints.
+
+## O que é Jest?
+
+O Jest é um framework de testes automatizados para JavaScript e TypeScript.
+
+Ele permite testar funções, componentes e funcionalidades de uma aplicação para verificar se estão funcionando como esperado.
+
+É muito utilizado em projetos com:
+
+- JavaScript e TypeScript.
+- React.
+- Node.js.
+- Aplicações web e APIs.
+
 
 ## Objetivo do projeto
 
@@ -13,12 +27,13 @@ Desenvolver uma estrutura de testes automatizados para validar operações CRUD 
 ## Tecnologias utilizadas
 
 | Tecnologia | Descrição |
-| JavaScript | Linguagem utilizada no desenvolvimento dos testes |
-| Node.js | Ambiente de execução JavaScript|
-Jest | Framework de testes automatizados
-Fetch API | Cliente HTTP para realizar requisições
-ServeRest | API REST utilizada como ambiente de testes
-Git e GitHub | Versionamento e hospedagem do projeto
+|---|---|
+| JavaScript | Linguagem utilizada no desenvolvimento dos testes. |
+| Node.js | Ambiente de execução JavaScript. |
+| Jest | Framework de testes automatizados. |
+| Fetch API | Cliente HTTP para realizar requisições. |
+| ServeRest | API REST utilizada como ambiente de testes. |
+| Git e GitHub | Versionamento e hospedagem do projeto. |
 
 ## Pré-requisitos
 
@@ -38,7 +53,11 @@ npm -v
 ## Estrutura do projeto
 
 ```bash
-testes-api/
+testes-api-jest/
+│
+├── .github
+│   └── workflows
+│       └── api-tests.yml
 │
 ├── tests/
 │   └── usuarios.test.js
@@ -55,13 +74,13 @@ testes-api/
 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone git@github.com:horadoqa/teste-api-jest.git
 ```
 
 2. Acesse a pasta do projeto
 
 ```bash
-cd testes-api-jest
+cd teste-api-jest
 ```
 
 3. Instale as dependências
@@ -85,7 +104,6 @@ No arquivo package.json, configure o script de execução:
   "test": "jest --runInBand"
 }
 ```
-
 
 O projeto utiliza a Fetch API nativa do Node.js, portanto não necessita de bibliotecas adicionais para realizar requisições HTTP em versões compatíveis do Node.js.
 
@@ -277,11 +295,10 @@ Como evolução do projeto, estão previstas as seguintes implementações:
 
 Este projeto foi desenvolvido com foco no aprendizado e na aplicação prática de Quality Assurance (QA), automação de testes de API REST e validação de serviços utilizando JavaScript.
 
-Tecnologias: JavaScript | Node.js | Jest | Fetch API | API REST
+- Tecnologias: JavaScript | Node.js | Jest | Fetch API | API REST
+- Categoria: API Testing | Test Automation | Quality Assurance
 
-Categoria: API Testing | Test Automation | Quality Assurance
-
-Sugestões para deixar seu GitHub ainda mais profissional
+## Sugestões para deixar seu GitHub ainda mais profissional
 
 Recomendo três melhorias para a apresentação do repositório:
 
