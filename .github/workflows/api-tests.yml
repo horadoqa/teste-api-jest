@@ -1,0 +1,45 @@
+
+name: API Tests - Jest
+
+# Eventos que executam o workflow
+on:
+  push:
+    branches:
+      - main
+      - master
+
+  pull_request:
+    branches:
+      - main
+      - master
+
+  # Permite execução manual pelo GitHub
+  workflow_dispatch:
+
+jobs:
+  api-tests:
+
+    name: Executar testes automatizados de API
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # 1. Baixar o código do repositório
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      # 2. Configurar Node.js
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # 3. Instalar dependências
+      - name: Instalar dependências
+        run: npm ci
+
+      # 4. Executar testes automatizados
+      - name: Executar testes de API com Jest
+        run: npm test
+
