@@ -8,7 +8,7 @@ O objetivo é validar os principais comportamentos de uma API por meio de testes
 
 ## O que é Jest?
 
-O Jest é um framework de testes automatizados para JavaScript e TypeScript.
+O [Jest](https://jestjs.io/) é um framework de testes automatizados para JavaScript e TypeScript.
 
 Ele permite testar funções, componentes e funcionalidades de uma aplicação para verificar se estão funcionando como esperado.
 
